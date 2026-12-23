@@ -11,7 +11,15 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
-
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "6a651b42-9bd8-4377-8e6c-4ec5be8b8b52",
+    });
+  });
+</script>
     <title>JadronX Studio | Edición de vídeo</title>
 
     <meta name="description" content="JadronX Studio | Edición de vídeo para gaming, Shorts y redes sociales. Montajes dinámicos y creativos para hacer destacar tus vídeos.">
